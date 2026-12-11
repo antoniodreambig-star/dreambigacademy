@@ -48,7 +48,7 @@ export default async function Landing() {
       <main className="main--flush">
         <section className="pubhero">
           <div className="wrap">
-            <p className="eyebrow" style={{ color: '#ff8fab' }}>Dream Big Studios · Killeen, TX</p>
+            <p className="eyebrow">Dream Big Studios · Killeen, TX</p>
             <h1>Audio engineering school in Killeen, TX.</h1>
             <p>
               Learn to record, mix and master music in Pro Tools inside a working Killeen recording studio. The Dream Big Academy is three standalone modules. Each runs {inP.length} in person, or {onl.length} online from anywhere, and you can take any one on its own. Students must be 16 or older.
