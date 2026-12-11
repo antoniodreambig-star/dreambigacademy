@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   twitter: { card: 'summary_large_image', title: 'Dream Big Academy', description: 'Learn to record, mix and master.', images: ['/share-app.png'] },
   appleWebApp: { title: 'Dream Big Academy', statusBarStyle: 'black-translucent' },
 };
-export const viewport: Viewport = { width: 'device-width', initialScale: 1, themeColor: '#1e0f33' };
+export const viewport: Viewport = { width: 'device-width', initialScale: 1, themeColor: '#0a0a0c' };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -30,7 +30,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         <link
           rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100,800..900&family=Kumbh+Sans:wght@400;600;700;800&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Inter+Tight:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500&display=swap"
         />
       </head>
       <body>
